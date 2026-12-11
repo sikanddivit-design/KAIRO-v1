@@ -3,7 +3,7 @@ title: "KAIRO-v1"
 github: "https://github.com/sikanddivit-design/KAIRO-v1"
 description: "KAIRO-v1 is a gesture-controlled ducted FPV drone ecosystem with a custom ESP32-S3 flight controller, wearable IMU finger-ring/wrist controller (KAIRO Band), low-latency 5.8GHz FPV headset (KAIRO Visor), and live Ice-Cyan telemetry app (KAIRO Studio). I am building this I feel like creating a drone will be a cool project to do and I can apply my knowledge of Aerospace Engineering in order to create something I'll be able to use to have fun year-round, something that I'll never get bored of."
 created_at: "2026-12-07"
-total_time: "1h 30m"
+total_time: "3h 30m"
 ---
 
 # December 8, 2026: Designed & routed the PCB Wearable Gesture Control for drone
@@ -16,3 +16,13 @@ Finished designing and routing the PCB for the kairo_band wrist/gesture controll
 ![](https://fabricate.hackclub-assets.com/836674253f6b73bea1acd749aff5c79b67c0698657fcfd23495e9bb25a8bbee5/image-png/Screenshot%202026-12-08%20215621.png)
 
 **Total time spent: 1h 30m**
+
+# December 11, 2026: Made the CAD for the band (controller)
+<!-- fabricate:entry 5935 -->
+
+Imported the kairo_band PCB into Fusion 360 and modeled the 3-piece wearable enclosure (Band_Bottom, Band_Top, and Finger_Ring). Built out the bottom tray with clearance underneath for a 1S LiPo battery, side watch-strap lugs, and a micro-USB cutout aligned with the Pico W. Modeled the frosted smoke-grey top cover with a 3mm light window over the WS2812B status LED, a front cable notch, and the embossed KAIRO-v1 branding, plus the ergonomic index-finger ring with angled pockets for the two thumb trigger buttons.
+
+![](https://fabricate.hackclub-assets.com/5e2e897e4667ad67c998c82453830c76d31dcfefe9714c6e596bf1d6a5403f74/image-png/Screenshot%202026-12-11%20123411.png)
+![](https://fabricate.hackclub-assets.com/ce3eee2bea74bc673d5beb4a87e72e698d624f18e76563d3092231df72c82078/image-png/Screenshot%202026-12-11%20123455.png)
+
+**Total time spent: 2h**
