@@ -3,7 +3,7 @@ title: "KAIRO-v1"
 github: "https://github.com/sikanddivit-design/KAIRO-v1"
 description: "KAIRO-v1 is a gesture-controlled ducted FPV drone ecosystem with a custom ESP32-S3 flight controller, wearable IMU finger-ring/wrist controller (KAIRO Band), low-latency 5.8GHz FPV headset (KAIRO Visor), and live Ice-Cyan telemetry app (KAIRO Studio). I am building this I feel like creating a drone will be a cool project to do and I can apply my knowledge of Aerospace Engineering in order to create something I'll be able to use to have fun year-round, something that I'll never get bored of."
 created_at: "2026-12-07"
-total_time: "3h 30m"
+total_time: "5h 30m"
 ---
 
 # December 8, 2026: Designed & routed the PCB Wearable Gesture Control for drone
@@ -24,5 +24,17 @@ Imported the kairo_band PCB into Fusion 360 and modeled the 3-piece wearable enc
 
 ![](https://fabricate.hackclub-assets.com/5e2e897e4667ad67c998c82453830c76d31dcfefe9714c6e596bf1d6a5403f74/image-png/Screenshot%202026-12-11%20123411.png)
 ![](https://fabricate.hackclub-assets.com/ce3eee2bea74bc673d5beb4a87e72e698d624f18e76563d3092231df72c82078/image-png/Screenshot%202026-12-11%20123455.png)
+
+**Total time spent: 2h**
+
+# December 12, 2026: Made the CAD for the headset (camera feed viewer)
+<!-- fabricate:entry 6090 -->
+
+Modeled the 3-piece KAIRO Visor FPV headset assembly in Fusion 360 (Visor_Front_Shell, Visor_Face_Gasket, and Visor_Light_Bar). Designed the shell around a 4.3" 800×480 LCD screen and a 55mm-spaced Fresnel lens slot, added side head-strap slots, a top SMA antenna port, a contoured matte-black face gasket with a nose-bridge cutout, and an Ice-Cyan front light bar above the embossed KAIRO-v1 branding.
+
+![](https://fabricate.hackclub-assets.com/d002ac274711677bef129e73aba656a1bcbe297aeb6e54c92a51f761f072e8ec/image-png/Screenshot%202026-12-12%20180103.png)
+![](https://fabricate.hackclub-assets.com/a8b52f2338e9d928685b5254926e97271c1a2dc6bb2be9cf7ebcd13803539368/image-png/Screenshot%202026-12-12%20180115.png)
+![](https://fabricate.hackclub-assets.com/2cabff20edf08413ec6b3cba19a742a960b13f53ca200cf94579b7a55f6f88e3/image-png/Screenshot%202026-12-12%20180127.png)
+![](https://fabricate.hackclub-assets.com/e9950671ccc03a69ba8dd8b2240902a0906405b648cf6ba2f391ea479db32fd7/image-png/Screenshot%202026-12-12%20180137.png)
 
 **Total time spent: 2h**
