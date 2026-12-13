@@ -3,7 +3,7 @@ title: "KAIRO-v1"
 github: "https://github.com/sikanddivit-design/KAIRO-v1"
 description: "KAIRO-v1 is a gesture-controlled ducted FPV drone ecosystem with a custom ESP32-S3 flight controller, wearable IMU finger-ring/wrist controller (KAIRO Band), low-latency 5.8GHz FPV headset (KAIRO Visor), and live Ice-Cyan telemetry app (KAIRO Studio). I am building this I feel like creating a drone will be a cool project to do and I can apply my knowledge of Aerospace Engineering in order to create something I'll be able to use to have fun year-round, something that I'll never get bored of."
 created_at: "2026-12-07"
-total_time: "5h 30m"
+total_time: "9h"
 ---
 
 # December 8, 2026: Designed & routed the PCB Wearable Gesture Control for drone
@@ -38,3 +38,12 @@ Modeled the 3-piece KAIRO Visor FPV headset assembly in Fusion 360 (Visor_Front_
 ![](https://fabricate.hackclub-assets.com/e9950671ccc03a69ba8dd8b2240902a0906405b648cf6ba2f391ea479db32fd7/image-png/Screenshot%202026-12-12%20180137.png)
 
 **Total time spent: 2h**
+
+# December 13, 2026: Built drone and band firmware plus the KAIRO Studio HUD app
+<!-- fabricate:entry 6202 -->
+
+Wrote the MicroPython firmware for both the kairo_band wrist controller and the kairo_fc flight controller (with a 50Hz Wi-Fi UDP control loop, 300ms failsafe timeout, and ToF LiDAR altitude hold) and built out the KAIRO Studio ground-control web HUD. Designed the interface around a DJI-inspired layout with a live external 5.8GHz FPV camera feed selector, a 3D perspective artificial horizon, a bottom attitude & wrist-heading compass, motor output bars, PID tuning drawer, and a LOG CSV telemetry exporter for testing.
+
+![](https://fabricate.hackclub-assets.com/670e2e80deb685b6a39ed799cd5dd7b8431a125a08a745010b357821c37d23d3/image-png/Screenshot%202026-12-13%20184435.png)
+
+**Total time spent: 3h 30m**
